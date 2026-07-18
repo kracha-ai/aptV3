@@ -1,0 +1,20 @@
+# Python 
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+.Python 
+env/ 
+venv/ 
+.env 
+.vscode/ 
+.idea/ 
+*.log 
+gl_mapping.json 
+*.xlsx 
+*.xls 
+debug_*.png 
+before_generate_*.png 
+timeout_*.png 
+no_download_btn_*.png 
+unknown_response_*.png 
